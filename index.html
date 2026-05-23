@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+  <link rel="stylesheet" href="./styles/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;900&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | Meet landing page</title>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <img src="./assets/logo.svg" alt="meet" class="logo">
+
+    <!-- Desktop only (left/right flanking images) -->
+    <img src="./assets/desktop/image-hero-left.png"  alt="" class="hero-left"  aria-hidden="true">
+
+    <!-- Mobile / Tablet top image -->
+    <img src="./assets/tablet/image-hero.png" alt="" class="hero-top" aria-hidden="true">
+
+    <div class="hero-body">
+      <h1>Group Chat<br>for Everyone</h1>
+      <p>Meet makes it easy to connect with others face-to-face virtually and collaborate across any device.</p>
+      <div class="btn-group">
+        <a href="#" class="btn btn--cyan">Download <span>v1.3</span></a>
+        <a href="#" class="btn btn--purple">What is it?</a>
+      </div>
+    </div>
+
+    <img src="./assets/desktop/image-hero-right.png" alt="" class="hero-right" aria-hidden="true">
+  </header>
+
+  <!-- DIVIDER 01 -->
+  <div class="divider" aria-hidden="true">
+    <div class="divider__line"></div>
+    <div class="divider__badge">01</div>
+  </div>
+
+  <!-- PHOTO GRID -->
+  <section class="photos" aria-label="Photo gallery">
+    <div class="photos__grid">
+      <img src="./assets/desktop/image-women-videochatting.jpg" alt="Woman videochatting on her laptop" class="photos__item">
+      <img src="./assets/desktop/image-men-in-meeting.jpg"      alt="Women looking at a phone together" class="photos__item">
+      <img src="./assets/desktop/image-woman-in-videocall.jpg"  alt="Man in a video call meeting"       class="photos__item">
+      <img src="./assets/desktop/image-man-texting.jpg"         alt="Man texting on his phone"          class="photos__item">
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <span class="features__tag">Built for modern use</span>
+    <h2>Smarter meetings, all in one place</h2>
+    <p>Send messages, share files, show your screen, and record your meetings — all in one workspace. Control who can join with invite-only team access, data encryption, and data export.</p>
+  </section>
+
+  <!-- DIVIDER 02 -->
+  <div class="divider divider--last" aria-hidden="true">
+    <div class="divider__line"></div>
+    <div class="divider__badge">02</div>
+  </div>
+
+  <!-- CTA FOOTER -->
+  <section class="cta">
+    <div class="cta__overlay" aria-hidden="true"></div>
+    <div class="cta__content">
+      <h2>Experience more together</h2>
+      <p>Stay connected with reliable HD meetings and unlimited one-on-one and group video sessions.</p>
+      <a href="#" class="btn btn--purple-cta">Download <span>v1.3</span></a>
+    </div>
+  </section>
+
+</body>
+</html>

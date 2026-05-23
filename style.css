@@ -1,0 +1,419 @@
+/* ============================================================
+   VARIABLES
+============================================================ */
+:root {
+  --cyan-600:   #4D96A9;
+  --cyan-300:   #8FE3F9;
+  --purple-600: #855FB1;
+  --purple-300: #D9B8FF;
+  --slate-900:  #28283D;
+  --slate-600:  #87879D;
+  --slate-300:  #D1D1DF;
+  --white:      #FAFAFA;
+}
+
+/* ============================================================
+   RESET
+============================================================ */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Red Hat Display", sans-serif;
+  background-color: var(--white);
+  color: var(--slate-600);
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+}
+
+/* ============================================================
+   HERO  —  Mobile first (375px)
+============================================================ */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 48px;
+  overflow: hidden;
+}
+
+.logo {
+  margin-bottom: 54px;
+}
+
+/* Desktop images hidden on mobile/tablet */
+.hero-left,
+.hero-right {
+  display: none;
+}
+
+/* Combined avatar image for mobile/tablet */
+.hero-top {
+  width: 100%;
+}
+
+.hero-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0 24px;
+  max-width: 480px;
+}
+
+h1 {
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 1.1;
+  color: var(--slate-900);
+  margin: 48px 0 24px;
+}
+
+.hero-body > p {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.625;
+  margin-bottom: 32px;
+}
+
+/* ============================================================
+   BUTTONS
+============================================================ */
+.btn-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 64px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 16px 40px;
+  border-radius: 29px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 900;
+  color: var(--white);
+  text-decoration: none;
+  transition: background-color 0.25s;
+  white-space: nowrap;
+}
+
+.btn--cyan       { background-color: var(--cyan-600); }
+.btn--cyan span  { color: var(--cyan-300); }
+.btn--cyan:hover { background-color: #71C0D4; }
+
+.btn--purple       { background-color: var(--purple-600); }
+.btn--purple:hover { background-color: #B18BDD; }
+
+/* ============================================================
+   DIVIDER
+============================================================ */
+.divider {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.divider__line {
+  width: 1px;
+  height: 84px;
+  background-color: var(--slate-300);
+}
+
+.divider__badge {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 1px solid var(--slate-300);
+  background-color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: 2.5px;
+  color: var(--slate-600);
+  position: relative;
+  z-index: 2;
+}
+
+/* Second divider overlaps into the CTA section */
+.divider--last {
+  position: relative;
+  z-index: 2;
+  margin-bottom: -28px;
+}
+
+/* ============================================================
+   PHOTOS  —  Mobile: 2×2 grid
+============================================================ */
+.photos {
+  padding: 64px 24px;
+}
+
+.photos__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  max-width: 1110px;
+  margin: 0 auto;
+}
+
+.photos__item {
+  width: 100%;
+  height: 144px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* ============================================================
+   FEATURES
+============================================================ */
+.features {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0 24px 64px;
+  max-width: 540px;
+  margin: 0 auto;
+}
+
+.features__tag {
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--cyan-600);
+  margin-bottom: 16px;
+}
+
+.features h2 {
+  font-size: 32px;
+  font-weight: 900;
+  line-height: 1.1;
+  color: var(--slate-900);
+  margin-bottom: 32px;
+}
+
+.features > p {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.625;
+}
+
+/* ============================================================
+   CTA  —  Background image + teal overlay
+============================================================ */
+.cta {
+  position: relative;
+  background-image: url('../assets/mobile/image-footer.jpg');
+  background-size: cover;
+  background-position: center;
+  padding-top: 28px; /* space for the overlapping divider badge */
+}
+
+.cta__overlay {
+  position: absolute;
+  inset: 0;
+  background-color: var(--cyan-600);
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+.cta__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 64px 24px 72px;
+  color: var(--white);
+  max-width: 1110px;
+  margin: 0 auto;
+}
+
+.cta__content h2 {
+  font-size: 32px;
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 24px;
+}
+
+.cta__content > p {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.625;
+  margin-bottom: 32px;
+  max-width: 400px;
+}
+
+.btn--purple-cta       { background-color: var(--purple-600); }
+.btn--purple-cta span  { color: var(--purple-300); }
+.btn--purple-cta:hover { background-color: #B18BDD; }
+
+/* ============================================================
+   TABLET  (≥ 768px)
+============================================================ */
+@media (min-width: 768px) {
+  h1 {
+    font-size: 48px;
+  }
+
+  .hero-body {
+    max-width: 573px;
+  }
+
+  .btn-group {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .photos__grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 11px;
+  }
+
+  .photos__item {
+    height: 160px;
+  }
+
+  .features {
+    max-width: 573px;
+  }
+
+  .features h2 {
+    font-size: 36px;
+  }
+
+  .cta {
+    background-image: url('../assets/tablet/image-footer.jpg');
+  }
+
+  .cta__content h2 {
+    font-size: 40px;
+  }
+
+  .cta__content > p {
+    max-width: 573px;
+  }
+}
+
+/* ============================================================
+   DESKTOP  (≥ 1024px)
+============================================================ */
+@media (min-width: 1024px) {
+  /* Hero becomes a 3-column grid */
+  .hero {
+    display: grid;
+    grid-template-areas:
+      "logo  logo  logo"
+      "left  body  right";
+    grid-template-columns: auto 1fr auto;
+    padding-top: 80px;
+  }
+
+  .logo {
+    grid-area: logo;
+    justify-self: center;
+    margin-bottom: 107px;
+  }
+
+  .hero-left {
+    grid-area: left;
+    display: block;
+    align-self: end;
+  }
+
+  /* Combined image hidden on desktop */
+  .hero-top {
+    display: none;
+  }
+
+  .hero-body {
+    grid-area: body;
+    align-self: center;
+    justify-self: center;
+    max-width: 448px;
+    padding: 0;
+    margin-bottom: 100px;
+  }
+
+  .hero-right {
+    grid-area: right;
+    display: block;
+    align-self: end;
+  }
+
+  h1 {
+    font-size: 64px;
+    margin-top: 0;
+  }
+
+  .photos {
+    padding: 72px 40px;
+  }
+
+  .photos__grid {
+    gap: 30px;
+  }
+
+  .photos__item {
+    height: 280px;
+  }
+
+  .features {
+    max-width: 540px;
+    padding-bottom: 72px;
+  }
+
+  .features h2 {
+    font-size: 40px;
+  }
+
+  .cta {
+    background-image: url('../assets/desktop/image-footer.jpg');
+  }
+
+  /* CTA becomes 3-column layout on desktop */
+  .cta__content {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    align-items: center;
+    text-align: left;
+    padding: 116px 80px;
+    gap: 32px;
+    max-width: 100%;
+  }
+
+  .cta__content h2 {
+    margin-bottom: 0;
+  }
+
+  .cta__content > p {
+    max-width: none;
+    margin-bottom: 0;
+  }
+}
+
+/* ============================================================
+   WIDE DESKTOP  (≥ 1440px)
+============================================================ */
+@media (min-width: 1440px) {
+  .photos {
+    padding: 80px 165px;
+  }
+
+  .cta__content {
+    padding: 116px 165px;
+  }
+}
